@@ -1,0 +1,6 @@
+[submodule "bmhero"]
+	path = bmhero
+	url = https://github.com/Bomberhackers/bmhero.git
+[submodule "BMHeroSyms"]
+	path = BMHeroSyms
+	url = https://github.com/RevoSucks/BMHeroSyms.git

@@ -1,0 +1,28 @@
+{
+    "authors" : [
+        "Revo"
+    ],
+    "config_schema" : {
+        "options" : [
+            {
+                "default" : 20,
+                "description" : "Spoofs the Hudson controller unlocking the Bonus mode(s) in Bomberman Hero.",
+                "id" : "unlock_bonus",
+                "max" : 30,
+                "min" : 1,
+                "name" : "Unlock Bonus Mode(s)",
+                "percent" : false,
+                "precision" : 1,
+                "step" : 1,
+                "type" : "Number"
+            }
+        ]
+    },
+    "description" : "This is an example mod for Bomberman Hero: Recompiled that can be used as a template for creating mods. When this mod is enabled, you will have the bonus levels/modes unlocked.\n\nFor more details, see https://github.com/RevoSucks/BMHeroRecompModTemplate.",
+    "display_name" : "Custom Bomberman in Levels",
+    "game_id" : "bmhero",
+    "id" : "unlock_bonus",
+    "minimum_recomp_version" : "0.2.4",
+    "short_description" : "Mod example that lets you have unlock the bonus mode(s).",
+    "version" : "1.0.0"
+}
